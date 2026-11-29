@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Promo - Kontrakin</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&display=swap" rel="stylesheet"/>
+    <link rel="stylesheet" href="k0ntrakin2.css" />
+  </head>
+  <body data-page="promo">
+    <header class="site-header">
+      <a class="brand" href="k0ntrakin2.html"><span class="brand-mark">K</span><span>kontra<span class="brand-green">kin.</span></span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Buka menu">☰</button>
+      <nav class="main-nav" id="mainNav"><a href="k0ntrakin2.html" class="nav-link">Beranda</a><a href="k0ntrakin2-katalog.html" class="nav-link">Cari Kontrakan</a><a href="k0ntrakin2-favorit.html" class="nav-link tenant-only">Favorit</a><a href="k0ntrakin2-promo.html" class="nav-link active">Promo</a><a href="k0ntrakin2-pembayaran.html" class="nav-link tenant-only">Pembayaran</a></nav>
+      <div class="header-actions">
+        <button class="btn btn-primary guest-only" data-action="open-auth" data-mode="login">Login</button>
+        <div class="profile-wrap tenant-only hidden" id="profileWrap">
+          <button class="profile-button" id="profileButton"><span class="avatar" id="profileAvatar">P</span><span class="profile-name" id="profileName">Profil</span><span class="chevron">⌄</span></button>
+          <div class="profile-menu hidden" id="profileMenu">
+            <div class="profile-menu-head"><strong id="menuUserName">Pengguna</strong><small id="menuUserEmail">email@example.com</small></div>
+            <a href="k0ntrakin2-profil.html">Profil Saya</a>
+            <button data-action="logout" class="logout-button">Logout</button>
+          </div>
+        </div>
+      </div>
+    </header>
+    <main>
+<section class="page active" id="page-promo"><div class="page-banner compact-banner"><span class="eyebrow">HEMAT BERSAMA KONTRAKIN</span><h1>Promo kontrakan</h1><p>Lihat penawaran harga spesial yang tersedia.</p></div><section class="container section">
+          <div class="filter-bar two">
+            <label class="search-field"><span>⌕</span><input id="promoSearch" type="search" placeholder="Cari nama atau daerah promo..." /></label>
+            <select id="promoSort"><option value="default">Urutkan: Rekomendasi</option><option value="low">Harga terendah</option><option value="high">Harga tertinggi</option><option value="disc">Diskon terbesar</option></select>
+          </div>
+          <div class="results-line"><span id="promoCount">0 promo ditemukan</span><span>Geser halaman untuk melihat pilihan lainnya</span></div>
+          <div class="property-grid" id="promoGrid"></div>
+          <div class="pagination"><button class="page-arrow" id="promoPrev">←</button><span id="promoLabel">1 / 1</span><button class="page-arrow" id="promoNext">→</button></div></section></section>
+    </main>
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <a class="brand footer-brand" href="k0ntrakin2.html"><span class="brand-mark">K</span><span>kontra<span class="brand-green">kin.</span></span></a>
+        <p>Temukan tempat tinggal yang tepat bersama Kontrakin.</p>
+        <small>© 2026 Kontrakin. Website prototype untuk keperluan pembelajaran. · <a class="footer-admin" href="k0ntrakin2-admin-login.html">Admin</a></small>
+      </div>
+    </footer>
+    <div class="modal-backdrop hidden" id="authModal">
+      <div class="modal-card auth-card">
+        <button class="modal-close" data-action="close-auth">×</button>
+        <div class="modal-heading"><span class="brand-mark">K</span><h2 id="authTitle">Login ke Kontrakin</h2><p id="authSubtitle">Masuk menggunakan akun yang sudah terdaftar.</p></div>
+        <form id="registerForm" class="auth-form hidden">
+          <label>Nama lengkap <input name="name" required placeholder="Nama lengkap" /></label>
+          <label>Email <input name="email" type="email" required placeholder="nama@email.com" /></label>
+          <label>Password <input name="password" type="password" minlength="6" required placeholder="Minimal 6 karakter" /></label>
+          <button class="btn btn-primary full-button" type="submit">Buat akun</button>
+          <p class="auth-switch">Sudah punya akun? <button type="button" data-auth-tab="login">Login di sini</button></p>
+        </form>
+        <form id="loginForm" class="auth-form">
+          <label>Email <input name="email" type="email" required placeholder="nama@email.com" /></label>
+          <label>Password <input name="password" type="password" required placeholder="Password akun" /></label>
+          <button class="btn btn-primary full-button" type="submit">Login</button>
+          <p class="auth-switch">Belum punya akun? <button type="button" data-auth-tab="register">Registrasi dahulu</button></p>
+        </form>
+      </div>
+    </div>
+    <div class="modal-backdrop hidden" id="detailModal"><div class="modal-card detail-modal"><button class="modal-close" data-action="close-detail">×</button><div id="detailContent"></div></div></div>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script src="kontrakin-data.js"></script>
+    <script src="k0ntrakin2.js"></script>
+  </body>
+</html>

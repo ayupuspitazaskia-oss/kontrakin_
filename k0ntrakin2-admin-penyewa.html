@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>KONTRAKIN - Data Penyewa</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="k0ntrakin2-admin.css" />
+  </head>
+  <body data-view="penyewa">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand"><span class="brand-mark">K</span><div><strong>KONTRAKIN</strong><small>ADMIN PANEL</small></div></div>
+      <div class="menu-label">MENU UTAMA</div>
+      <nav><a class="nav-item" href="k0ntrakin2-admin.html">▦ Dashboard</a><a class="nav-item" href="k0ntrakin2-admin-kontrakan.html">⌂ Data Kontrakan</a><a class="nav-item active" href="k0ntrakin2-admin-penyewa.html">♙ Data Penyewa</a><a class="nav-item" href="k0ntrakin2-admin-pembayaran.html">▣ Pembayaran</a><a class="nav-item" href="k0ntrakin2-admin-promo.html">◇ Kelola Promo</a></nav>
+      <div class="side-bottom">
+        <div class="help"><strong>Butuh bantuan?</strong><p>Kelola data kontrakan dengan mudah melalui KONTRAKIN.</p></div>
+        <button class="logout" data-act="logout">↪ Keluar</button>
+      </div>
+    </aside>
+    <div class="main">
+      <header class="topbar">
+        <button class="burger" data-act="menu" aria-label="Menu">☰</button>
+        <div><small>MANAGEMENT SYSTEM</small><h1 id="pageTitle">Data Penyewa</h1></div>
+        <div class="me"><span class="avatar" id="meAvatar">A</span><div><strong id="meName">Administrator</strong><small>Admin KONTRAKIN</small></div></div>
+      </header>
+      <main class="content">
+        <section class="view active">
+          <h2>Data Penyewa</h2><p class="sub">Informasi pengguna yang telah mendaftar.</p><div class="card"><div class="toolbar"><input class="search" data-q="tenant" type="search" placeholder="Cari nama atau email penyewa..." /></div><div class="table-wrap"><table><thead><tr><th>Nama Penyewa</th><th>Email</th><th>Nomor Telepon</th><th>Kontrakan Disewa</th></tr></thead><tbody id="tb-tenant"></tbody></table></div><div class="pager" id="pg-tenant"></div></div>
+        </section>
+        <footer>© 2026 KONTRAKIN. All Rights Reserved.</footer>
+      </main>
+    </div>
+
+    <div class="toast" id="toast" role="status"></div>
+    <script src="kontrakin-data.js"></script>
+    <script src="k0ntrakin2-admin.js"></script>
+  </body>
+</html>
